@@ -4,12 +4,20 @@
 
 - Usually 2–3 people.
 - Friends also have their own channels.
-- The main channel remains centred on its main creator.
+- The main channel remains centred on its main creator, **Bottleneckmaster**.
 - Friends are recurring personalities, not just occasional guests.
 
 ## Shared creator circle, independent channels
 
 Each person should be able to develop their own channel, style and upload rhythm. Collaborations can connect the audiences, but no channel should depend on another person being available.
+
+## Brand-first presence
+
+The initial Bottleneckmaster rollout is focused on setting up a recognizable public identity before publishing videos:
+- Use the same creator name and, where available, matching handles across selected platforms.
+- Keep the panda mascot, profile imagery, colors and short bio consistent.
+- Make it clear that Bottleneckmaster is its own creator brand.
+- Do not create a shared group identity unless the friends explicitly want one.
 
 ## On-camera dynamic
 
@@ -28,6 +36,7 @@ Each person should be able to develop their own channel, style and upload rhythm
 
 ## Still to decide
 
+- Which platforms each creator will use.
 - Whether the friend group should have a shared name or visual identity.
 - How prominently friends' own channels should be linked.
 - Whether viewers should be encouraged to follow each creator individually.
