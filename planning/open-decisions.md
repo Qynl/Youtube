@@ -3,13 +3,14 @@
 This is the live checklist for channel-level planning. Unchecked items are not final decisions.
 
 ## Channel identity
-- [ ] Choose channel name and handle.
-- [ ] Decide whether the name should connect to friends' channels.
+- [x] Choose channel name: **Bottleneckmaster**.
+- [ ] Secure and confirm the same handle across the chosen platforms.
 - [ ] Finalize the one-sentence channel description.
 
 ## Audience and community
-- [ ] Choose a growth approach: community-first, reach-first or balanced.
-- [ ] Decide how viewers can participate.
+- [x] Choose the initial growth approach: **brand-first launch**. Establish a consistent, recognizable presence before publishing videos.
+- [ ] Choose the initial platforms and set up their profiles.
+- [ ] Decide how viewers can participate once the channel is active.
 - [ ] Decide how much individual attention recurring friends should receive.
 
 ## Content direction
@@ -24,11 +25,13 @@ This is the live checklist for channel-level planning. Unchecked items are not f
 - [ ] Clarify how friends want to appear in each other's content.
 
 ## Branding
-- [ ] Choose exact color palette.
-- [ ] Choose typography.
-- [ ] Choose logo concept.
-- [ ] Design banner and profile-picture system.
-- [ ] Establish thumbnail template rules.
+- [x] Choose the core mascot direction: the established panda artwork.
+- [x] Choose the initial visual direction: deep red, forest green and warm off-white.
+- [ ] Finalize exact color values and typography.
+- [ ] Finish the profile-picture crop and simplified mascot icon.
+- [ ] Finalize the channel banner and check its device crops.
+- [ ] Create a transparent video watermark.
+- [ ] Establish thumbnail template rules and mascot expressions.
 
 ## Production
 - [ ] Confirm recording and editing workflow.
@@ -38,6 +41,7 @@ This is the live checklist for channel-level planning. Unchecked items are not f
 
 ## Already decided
 
+- Channel name: **Bottleneckmaster**.
 - German-language gaming channel.
 - Personality-driven, with the main creator at the centre.
 - Main games: Minecraft BedWars and Roblox RIVALS.
@@ -51,7 +55,8 @@ This is the live checklist for channel-level planning. Unchecked items are not f
 - Consistent but flexible uploads.
 - Balance quality and quantity.
 - Serious ambition to grow while keeping the project fun.
+- **Launch approach:** build the visual identity and set up the public profiles first; no video uploads are required during this initial setup phase.
 
 ## Next step
 
-Finish the channel-level decisions before moving into individual video concepts.
+Plan the brand-first profile setup: choose platforms, secure matching handles where available, and write consistent bios. Keep individual video concepts and scripts for later.
